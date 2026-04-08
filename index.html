@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="expenseApp">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+
+  <!-- AngularJS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+
+  <!-- React -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body ng-controller="mainController">
+
+<div class="container">
+  <h1>💰 Expense Tracker</h1>
+
+  <div class="card">
+    <div id="reactForm"></div>
+  </div>
+
+  <div class="card">
+    <h2>Transactions</h2>
+    <ul>
+      <li ng-repeat="t in transactions" ng-class="t.type">
+        <span>{{t.title}}</span>
+        <span>₹{{t.amount}}</span>
+        <button ng-click="deleteItem($index)">✖</button>
+      </li>
+    </ul>
+  </div>
+
+  <div class="balance-box">
+    <h3>Balance</h3>
+    <h2>₹{{balance}}</h2>
+  </div>
+</div>
+
+<script src="angular.js"></script>
+<script type="text/babel" src="react.js"></script>
+
+</body>
+</html>

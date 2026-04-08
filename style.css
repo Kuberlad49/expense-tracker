@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #5f2c82, #49a09d);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 420px;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 25px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* CARD STYLE */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  background: #f9f9f9;
+  font-weight: 500;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* INCOME / EXPENSE COLORS */
+li.income {
+  border-left: 6px solid #00c853;
+}
+
+li.expense {
+  border-left: 6px solid #ff5252;
+}
+
+/* DELETE BUTTON */
+li button {
+  width: auto;
+  padding: 6px 10px;
+  background: #ff5252;
+  font-size: 12px;
+}
+
+/* BALANCE */
+.balance-box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.balance-box h3 {
+  color: #777;
+}
+
+.balance-box h2 {
+  margin-top: 5px;
+  font-size: 28px;
+  color: #333;
+}
